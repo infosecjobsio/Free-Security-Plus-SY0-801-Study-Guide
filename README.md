@@ -2,7 +2,7 @@
 
 Plain English notes, exam clue words and practice questions for the new Security+ exam (version 8, SY0-801). It follows CompTIA's official objective order and grows with our free video course.
 
-**Start here:** [30 minute a day study plan](00-study-plan.md) | [Free practice test](https://infosecjobs.io/prep/security-plus/sample) | [Video course](https://infosecjobs.io/yt)
+**Start here:** [30 minute a day study plan](00-study-plan.md) | [Free practice test](https://infosecjobs.io/prep/security-plus/sample) | [Video course playlist](https://www.youtube.com/playlist?list=PLI6wQTYnJh8A)
 
 ## The exam at a glance
 

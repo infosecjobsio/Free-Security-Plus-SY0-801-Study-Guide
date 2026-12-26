@@ -1,6 +1,6 @@
 # A 30 Minute a Day Study Plan
 
-[Back to the guide](README.md)
+[Back to the guide](README.md) | [Watch the 3 minute video](https://youtu.be/GXQQdV1twBw)
 
 You still pay for the exam. The studying can cost you nothing.
 

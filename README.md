@@ -31,7 +31,7 @@ Domains 2 and 4 are just over half the exam. That's where most of your hours sho
 | Objective | Notes | Video |
 |---|---|---|
 | Study plan | [Read](00-study-plan.md) | [Watch](https://youtu.be/GXQQdV1twBw) |
-| 1.1 Security controls | Dec 29 | Dec 29 |
+| 1.1 Security controls | [Read](01-security-controls.md) | [Watch](https://youtu.be/C8S4pCc32qc) |
 | 1.2 Change management | Jan 3 | Jan 3 |
 | 1.3 PKI and certificates | Next | Next |
 

@@ -1,0 +1,7 @@
+id,system,weakness,cvss,internet_facing,attacked_now,importance
+F1,Test server,Old web server version,9.8,no,no,low
+F2,VPN gateway,Sign-in can be skipped,8.6,yes,yes,high
+F3,Payroll database,Missing patch,7.5,no,no,high
+F4,Lobby screen,Weak default password,8.1,no,no,low
+F5,Public website,Visitors can upload any file,7.2,yes,no,high
+F6,Staff laptops,Browser is one version behind,6.5,yes,yes,medium

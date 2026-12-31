@@ -1,0 +1,3 @@
+Patient: Lee Park
+Date of birth: 1990-04-02
+Visit: knee pain

@@ -1,0 +1,18 @@
+# Cloud setup for the parcel tracking site
+storage "customer-labels" {
+  public_access = true
+  encryption    = false
+}
+firewall "web" {
+  allow_port    = 443
+  allow_from    = "0.0.0.0/0"
+}
+firewall "admin" {
+  allow_port    = 22
+  allow_from    = "0.0.0.0/0"
+}
+database "orders" {
+  public_access = false
+  encryption    = true
+  backups_days  = 0
+}

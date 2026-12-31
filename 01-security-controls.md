@@ -1,6 +1,6 @@
 # 1.1 Security Controls
 
-[Watch the video](https://youtu.be/C8S4pCc32qc) | [Back to the guide](README.md)
+[Watch the video](https://youtu.be/LjrcBK42dM4) | [Do the lab](labs/01-find-your-controls.md) | [Back to the guide](README.md)
 
 **The big idea:** no single control is perfect, so you stack several. Every control gets two labels: what it is (category) and what it does (type).
 
@@ -94,4 +94,4 @@ A. Technical and preventive  B. Managerial and directive  C. Operational and det
 
 </details>
 
-There are three more in [the video](https://youtu.be/C8S4pCc32qc), and 30 in the [free practice test](https://infosecjobs.io/prep/security-plus/sample).
+There are three more in [the video](https://youtu.be/LjrcBK42dM4), and 30 in the [free practice test](https://infosecjobs.io/prep/security-plus/sample).

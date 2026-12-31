@@ -1,0 +1,2 @@
+app_name = parcel-tracker
+app_color = green

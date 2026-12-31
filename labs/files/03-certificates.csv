@@ -1,0 +1,7 @@
+site,name_on_certificate,issued_by,expires,status
+shop.parcelpine.example,shop.parcelpine.example,Example Public CA,2027-09-30,good
+mail.parcelpine.example,*.parcelpine.example,Example Public CA,2027-06-12,good
+old.parcelpine.example,old.parcelpine.example,Example Public CA,2026-11-02,good
+printer.parcelpine.example,printer.parcelpine.example,printer.parcelpine.example,2031-01-01,good
+pay.parcelpine.example,shop.parcelpine.example,Example Public CA,2027-09-30,good
+vpn.parcelpine.example,vpn.parcelpine.example,Example Public CA,2027-08-15,revoked

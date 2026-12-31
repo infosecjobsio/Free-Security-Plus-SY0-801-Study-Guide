@@ -1,0 +1,2 @@
+Label printer update 4.2
+Fixes a paper jam warning.

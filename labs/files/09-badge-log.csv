@@ -1,0 +1,12 @@
+time,person,badge_type,door,result
+2027-01-11 07:58,Dana Reyes,employee,Front door,opened
+2027-01-11 08:03,Lee Park,employee,Front door,opened
+2027-01-11 08:15,Guest 14,visitor,Front door,opened
+2027-01-11 08:41,Dana Reyes,employee,Server room,opened
+2027-01-11 09:20,Guest 14,visitor,Server room,denied
+2027-01-11 09:21,Guest 14,visitor,Server room,denied
+2027-01-11 09:22,Lee Park,employee,Server room,opened
+2027-01-11 10:05,Sam Ortiz,employee,Server room,opened
+2027-01-11 12:30,Lee Park,employee,Warehouse gate,opened
+2027-01-11 12:31,Lee Park,employee,Front door,opened
+2027-01-11 23:47,Northvent 2,contractor,Plant control room,opened

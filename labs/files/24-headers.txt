@@ -1,0 +1,10 @@
+From: "Parcelpine Payroll" <payroll@parcelpine.example>
+Reply-To: payroll.parcelpine@freemail.example
+Return-Path: <bounce@bulk-sender.example>
+To: dana@parcelpine.example
+Subject: Confirm your bank details today
+Received: from mail.bulk-sender.example (203.0.113.41) by mx.parcelpine.example; Fri, 15 Jan 2027 08:12:09 +0000
+Authentication-Results: mx.parcelpine.example;
+ spf=pass smtp.mailfrom=bulk-sender.example;
+ dkim=pass header.d=bulk-sender.example;
+ dmarc=fail (p=none) header.from=parcelpine.example

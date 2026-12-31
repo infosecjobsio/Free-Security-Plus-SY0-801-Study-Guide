@@ -1,0 +1,9 @@
+control,category,type
+"Camera over the loading dock",Physical,Detective
+"Sign that says the area is monitored",Physical,Deterrent
+"Firewall rule that blocks remote desktop",Technical,Preventive
+"Policy that tells staff to lock their screens",Managerial,Directive
+"Restoring a server from last night's backup",Technical,Corrective
+"Guard who checks badges at the door",Operational,Preventive
+"Alert when someone signs in at 3 AM",Technical,Detective
+"Separate network for an old machine that can't be patched",Technical,Compensating

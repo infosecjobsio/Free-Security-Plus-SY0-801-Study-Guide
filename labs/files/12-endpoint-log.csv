@@ -1,0 +1,11 @@
+time,computer,event
+2027-01-12 09:02,FRONT-DESK,"User opened free-invoice-maker.exe from a download"
+2027-01-12 09:03,FRONT-DESK,"free-invoice-maker.exe added itself to the startup list"
+2027-01-12 09:05,FRONT-DESK,"Every key press is being written to a hidden file"
+2027-01-12 09:35,FRONT-DESK,"Hidden file sent to 203.0.113.50"
+2027-01-12 10:10,WAREHOUSE-1,"New program arrived from FRONT-DESK with no user signed in"
+2027-01-12 10:12,WAREHOUSE-2,"New program arrived from WAREHOUSE-1 with no user signed in"
+2027-01-12 10:14,WAREHOUSE-3,"New program arrived from WAREHOUSE-2 with no user signed in"
+2027-01-12 18:00,OFFICE-7,"Script waited for a set date and then deleted a shared folder"
+2027-01-12 18:30,OFFICE-9,"PowerShell ran code in memory and no new file was saved"
+2027-01-12 23:59,WAREHOUSE-1,"8,412 files renamed to end in .locked"

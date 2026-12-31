@@ -90,6 +90,10 @@ Domains 2 and 4 are just over half the exam. That's where most of your hours sho
 
 Finished a few labs? Work a full case in our [SOC practice cases](https://github.com/infosecjobsio/SOC-Practice-Cases): read the alert, search the logs, check your answers and write it up. It's free too.
 
+## What to take after Security+
+
+Our [cybersecurity certification roadmap](https://github.com/infosecjobsio/Cybersecurity-Certification-Roadmap) shows which exam comes next for the job you want. It has two posters to print and the price of the exams we could check.
+
 ## Help make it better
 
 Found a mistake or a step that failed? [Open an issue](../../issues) or read [how to contribute](CONTRIBUTING.md).

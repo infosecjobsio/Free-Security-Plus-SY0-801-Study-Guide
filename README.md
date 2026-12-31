@@ -86,6 +86,10 @@ Domains 2 and 4 are just over half the exam. That's where most of your hours sho
 4. Do the lab the same day.
 5. Put anything you missed on a short list. Start tomorrow with that list.
 
+## Practice on a real-looking alert
+
+Finished a few labs? Work a full case in our [SOC practice cases](https://github.com/infosecjobsio/SOC-Practice-Cases): read the alert, search the logs, check your answers and write it up. It's free too.
+
 ## Help make it better
 
 Found a mistake or a step that failed? [Open an issue](../../issues) or read [how to contribute](CONTRIBUTING.md).
